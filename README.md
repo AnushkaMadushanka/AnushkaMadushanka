@@ -27,7 +27,7 @@ tools.
 
 <!-- torch:start -->
 
-<a href="https://torch.anushkamadushanka1998.workers.dev/claim"><img alt="World map of the torch's route, currently in Santa Clara, United States" src="https://raw.githubusercontent.com/AnushkaMadushanka/AnushkaMadushanka/main/assets/map-0003.svg" width="100%"></a>
+<a href="https://torch.anushkamadushanka1998.workers.dev/claim"><img alt="World map of the torch's route, currently in Greater Noida, India" src="https://raw.githubusercontent.com/AnushkaMadushanka/AnushkaMadushanka/main/assets/map-0004.svg" width="100%"></a>
 
 <a href="https://torch.anushkamadushanka1998.workers.dev/claim"><img alt="Take the torch to my city" src="https://raw.githubusercontent.com/AnushkaMadushanka/AnushkaMadushanka/main/assets/take-the-torch.svg" width="100%"></a>
 
@@ -50,6 +50,7 @@ clicked before you. Source is in [`worker/`](worker/).
 
 **Where it has been**
 
+- Santa Clara, United States — 14,563 km
 - Negombo, Sri Lanka — 41 km
 - Maharagama, Sri Lanka — 12 km
 - Colombo, Sri Lanka — 0 km
