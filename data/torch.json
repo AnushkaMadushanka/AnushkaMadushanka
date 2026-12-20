@@ -55,7 +55,18 @@
       "km": 12417.9,
       "totalKm": 27034,
       "at": "2026-12-07T20:32:01.281Z"
+    },
+    {
+      "city": "La Plata",
+      "region": "Buenos Aires",
+      "country": "AR",
+      "lat": -34.86,
+      "lon": -58.02,
+      "n": 5,
+      "km": 15783,
+      "totalKm": 42817,
+      "at": "2026-12-20T21:10:44.218Z"
     }
   ],
-  "map": "assets/map-0004.svg"
+  "map": "assets/map-0005.svg"
 }
