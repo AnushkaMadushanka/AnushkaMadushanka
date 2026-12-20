@@ -66,7 +66,18 @@
       "km": 15783,
       "totalKm": 42817,
       "at": "2026-12-20T21:10:44.218Z"
+    },
+    {
+      "city": "Giza",
+      "region": "Giza",
+      "country": "EG",
+      "lat": 30.01,
+      "lon": 31.21,
+      "n": 6,
+      "km": 11791.2,
+      "totalKm": 54608.2,
+      "at": "2026-12-20T21:11:00.528Z"
     }
   ],
-  "map": "assets/map-0005.svg"
+  "map": "assets/map-0006.svg"
 }
